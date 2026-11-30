@@ -1,0 +1,513 @@
+@charset "utf-8";
+
+.yt-uix-button-action-menu, .yt-uix-button-action-menu:focus:hover, .yt-uix-button-lockup-action-menu, .yt-uix-button-lockup-action-menu:focus:hover { box-shadow: none; }
+
+.yt-uix-button-action-menu .yt-uix-button-arrow { display: none; }
+
+.yt-uix-button-action-menu::before, .yt-uix-button-lockup-action-menu::before { opacity: 0.8; background: url(../assets/3-www-hitchhiker-vflXBOoAR.webp) -636px -99px / auto no-repeat; width: 13px; height: 13px; }
+
+.yt-uix-button-action-menu:hover::before, .yt-uix-button-active.yt-uix-button-lockup-action-menu::before { opacity: 1; }
+
+.yt-uix-button-action-menu, .yt-uix-button-lockup-action-menu { width: 20px; height: 20px; border: none; padding: 0px; background: transparent; cursor: pointer; }
+
+#browse-items-primary .item-section > li > .yt-lockup-tile .yt-uix-menu-top-level-button, .yt-section-hover-container .yt-uix-button-action-menu, .yt-section-hover-container .yt-uix-menu-top-level-button { opacity: 0.5; }
+
+.yt-lockup .yt-uix-button-action-menu, .yt-lockup .yt-uix-button-lockup-action-menu, .video-list-item .related-item-action-menu .yt-uix-button { opacity: 0; }
+
+#browse-items-primary .item-section > li > .yt-lockup-tile:hover .yt-uix-menu-top-level-button, .yt-section-hover-container .yt-uix-button-action-menu.yt-uix-button-active, .yt-section-hover-container .yt-uix-menu-top-level-flow-button, .yt-section-hover-container:hover .yt-uix-button-action-menu, .yt-section-hover-container:hover .yt-uix-menu-top-level-button, .yt-lockup .yt-uix-button-action-menu.yt-uix-button-active, .yt-lockup:hover .yt-uix-button-action-menu, .yt-uix-menu-trigger.yt-uix-menu-trigger-selected .yt-uix-button-action-menu, .yt-uix-button-action-menu:focus, .yt-lockup .yt-uix-button-lockup-action-menu.yt-uix-button-active, .yt-lockup:hover .yt-uix-button-lockup-action-menu, .yt-uix-button-lockup-action-menu:focus, .yt-uix-menu-trigger.yt-uix-menu-trigger-selected .yt-uix-button-lockup-action-menu, .video-list-item:hover .related-item-action-menu .yt-uix-button { opacity: 1; }
+
+.overlay-confirmation-preferences-dialog, .subscription-preferences-overlay-loading { width: 330px; min-height: 140px; overflow: hidden; }
+
+.subscription-preferences-overlay-loading .yt-spinner { padding-top: 60px; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-preferences-container { width: 330px; }
+
+.overlay-confirmation-preferences-dialog .yt-uix-button-subscription-container { margin-left: 10px; display: inline-block; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-content { margin-top: 15px; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-menu { margin-left: 5px; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-channel-info { margin-top: 20px; font-size: 18px; font-weight: 500; line-height: 20px; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-delivery-method { color: rgb(118, 118, 118); margin-top: 28px; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-preferences-option:not(.none) { height: 24px; margin-bottom: 8px; }
+
+.overlay-confirmation-preferences-dialog .overlay-confirmation-preferences-update-frequency, .overlay-confirmation-preferences-dialog .receive-post-updates { padding-right: 8px; }
+
+.overlay-confirmation-preferences-dialog .yt-horizontal-rule.overlay-confirmation-content-divider, .overlay-confirmation-preferences-dialog .yt-horizontal-rule overlay-confirmation-content-divider { margin: 14px 0px; }
+
+.subscription-preferences-overlay-content .yt-uix-button-size-default { min-width: 60px; }
+
+.subscription-preferences-overlay-content .yt-uix-overlay-actions { padding: 16px; }
+
+.unsubscribe-confirmation-overlay-content .unsubscribe-confirmation-message { margin-top: 20px; }
+
+#yt-keyboard-shortcuts-dialog .yt-dialog-title { border-bottom: 1px solid rgb(118, 118, 118); color: rgb(255, 255, 255); line-height: 2em; margin-bottom: 10px; padding-top: 10px; }
+
+#yt-keyboard-shortcuts-close .yt-uix-button-content { line-height: 2em; }
+
+#yt-keyboard-shortcuts-dialog .yt-dialog-fg { background-color: rgba(0, 0, 0, 0.85098); border: none; border-radius: 10px; }
+
+#yt-keyboard-shortcuts-dialog .yt-dialog-fg-content { color: rgb(255, 255, 255); font-weight: normal; }
+
+.yt-keyboard-shortcuts-clickable, .yt-keyboard-shortcut-group, .yt-keyboard-shortcut-key { color: rgb(221, 221, 0); font-weight: 500; }
+
+.yt-keyboard-shortcuts-clickable { cursor: pointer; text-decoration: underline; }
+
+#yt-keyboard-shortcuts { outline: 0px; }
+
+.yt-keyboard-shortcuts { display: inline-table; }
+
+.yt-keyboard-shortcuts:nth-child(1n+2) { margin-left: 30px; }
+
+.yt-keyboard-shortcut { display: table-row; white-space: nowrap; }
+
+.yt-keyboard-shortcut-keys { text-align: right; display: table-cell; }
+
+.yt-keyboard-shortcut-action { display: table-cell; }
+
+.yt-keyboard-shortcut-delimeter { margin-right: 5px; }
+
+.yt-keyboard-shortcut-key { font-family: monospace; }
+
+.yt-picker { margin-right: 20px; }
+
+.yt-picker-header { margin-bottom: 10px; border-bottom: 1px solid rgb(238, 238, 238); }
+
+.yt-picker-header .yt-close { float: right; }
+
+.yt-picker-header h3.yt { margin-bottom: 3px; }
+
+.yt-picker-content { font-size: 11px; }
+
+.yt-picker-content a, .yt-picker-content button { display: block; line-height: 14px; margin: 8px 0px; }
+
+.yt-picker-content strong { display: block; line-height: 14px; margin: 8px 0px; color: rgb(0, 0, 0); }
+
+.yt-picker-section { text-align: left; padding-left: 5px; padding-right: 5px; }
+
+.yt-picker-grid { vertical-align: top; font-size: 11px; width: 165px; margin-right: 14px; display: inline-block; }
+
+.yt-picker-hr { border-width: 1px 0px 0px; border-right-style: initial; border-bottom-style: initial; border-left-style: initial; border-right-color: initial; border-bottom-color: initial; border-left-color: initial; border-image: initial; border-top-style: solid; border-top-color: rgb(238, 238, 238); margin: 10px 0px 20px; }
+
+.yt-picker.yt-uix-button-menu-external { width: 900px; padding: 10px; }
+
+.yt-picker.yt-uix-button-menu-external .yt-close { display: none; }
+
+#yt-picker-country-footer, #yt-picker-language-footer, #yt-picker-safetymode-footer { color: rgb(102, 102, 102); margin-top: 5px; padding: 10px; background: rgb(255, 255, 255); border-radius: 3px; box-shadow: rgb(204, 204, 204) 0px 1px 2px; }
+
+#safety-mode-description ul { margin-left: 0px; list-style: disc; }
+
+#safety-mode-description li { margin-left: 1.5em; margin-bottom: 0px; }
+
+#safety-form { font-size: 11px; }
+
+#yt-picker-safetymode-footer a, #yt-picker-safetymode-footer button, #yt-picker-safetymode-footer strong { display: inline; }
+
+#safety-form label { font-weight: 500; }
+
+#safety-form label + label { margin-left: 10px; }
+
+#safety-form p { margin: 5px 0px; }
+
+#safety-form p.safety-submit { border-top: 1px solid rgb(238, 238, 238); margin-top: 10px; padding-top: 10px; }
+
+#safety-mode-unlock-section p { font-weight: 500; margin-top: 15px; }
+
+#safety-mode-unlock-section li { margin-bottom: 5px; }
+
+.yt-picker-region-flag { float: left; margin-right: 5px; height: 13px; width: 18px; }
+
+.yt-picker-region-name { overflow: hidden; }
+
+.flag_worldwide { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1905px / auto no-repeat; width: 17px; height: 11px; }
+
+.flag_AFG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -834px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_AGO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -868px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ALB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -204px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_AND { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -511px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ARE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -970px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ARG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3127px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ARM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2838px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ATG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -596px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_AUS { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1480px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_AUT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2804px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_AZE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -664px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BDI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1803px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BEL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -630px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BEN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1072px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BFA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2022px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BGD { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -256px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BGR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1786px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BHR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2277px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BHS { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1123px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BIH { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2515px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BLR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3008px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BLZ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -17px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BOL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -341px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BRA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -102px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BRB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -375px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BRN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1854px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BTN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1616px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_BWA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -290px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CAF { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2600px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CAN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1548px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CHE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -307px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CHL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -715px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CHN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -187px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CIV { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1971px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CMR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2753px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_COD { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2192px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_COG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1752px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_COL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2855px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_COM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2209px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CPV { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3229px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CRI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2260px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CUB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3059px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CYP { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1140px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_CZE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1361px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_DEU { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1004px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_DJI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2107px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_DMA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1920px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_DNK { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2345px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_DOM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1599px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_DZA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1242px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ECU { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1701px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_EGY { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2736px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ERI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1310px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ESP { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1837px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_EST { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3161px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ETH { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2481px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_FIN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1191px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_FJI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2124px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_FRA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -119px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_FSM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1038px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GAB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1378px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GBR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -613px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GEO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2362px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GHA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2668px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GIN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2940px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GMB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -68px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GNB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1633px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GNQ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px 0px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GRC { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2719px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GRD { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2175px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GTM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2073px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_GUY { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1871px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_HKG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2872px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_HND { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1395px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_HRV { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2226px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_HTI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -936px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_HUN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1412px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_IDN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1344px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_IND { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3093px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_IRL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1565px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_IRN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1514px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_IRQ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -647px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ISL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2821px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ISR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3076px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ITA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2498px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_JAM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3212px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_JOR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1225px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_JPN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1174px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KAZ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2090px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KEN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -817px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KGZ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2991px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KHM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2651px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KIR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2770px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KNA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3110px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KOR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2787px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_KWT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2702px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LAO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -273px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LBN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1293px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LBR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1021px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LBY { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3025px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LCA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -953px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LIE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2549px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LKA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1988px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LSO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1667px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LTU { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -902px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LUX { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -698px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_LVA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -392px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MAR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1718px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MCO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3246px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MDA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -477px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MDG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2430px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MDV { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -221px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MEX { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -851px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MHL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2379px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MKD { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -766px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MLI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2889px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MLT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1106px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MMR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1463px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MNE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -238px / auto no-repeat; width: 18px; height: 14px; }
+
+.flag_MNG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2141px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MOZ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1820px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MRT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -51px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MUS { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3280px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MWI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2566px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_MYS { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2906px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NAM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3297px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NER { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -749px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NGA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2957px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NIC { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2294px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NLD { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2005px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NOR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1497px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NPL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2974px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NRU { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2583px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_NZL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -800px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_OMN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -409px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PAK { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -885px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PAN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1684px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PER { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1055px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PHL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2447px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PLW { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -460px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PNG { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2617px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_POL { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3042px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PRI { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3263px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PRK { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -494px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PRT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3178px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_PRY { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1157px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_QAT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1327px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ROU { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -358px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_RUS { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -732px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_RWA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2532px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SAU { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2685px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SDN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1888px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SEN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -562px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SGP { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -987px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SLB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1650px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SLE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -85px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SLV { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1531px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SMR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1208px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SOM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2328px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SRB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1954px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_STP { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -153px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SUR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2634px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SVK { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1446px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SVN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -783px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SWE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1429px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SWZ { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2158px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SYC { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3195px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_SYR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -136px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TCD { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1276px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TGO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2464px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_THA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -426px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TJK { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2396px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TKM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -528px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TON { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -324px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TTO { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2923px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TUN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -919px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TUR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -579px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TUV { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -681px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TWN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -545px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_TZA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2039px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_UGA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2243px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_UKR { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -34px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_URY { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -3144px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_USA { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2311px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_UZB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1937px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_VCT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1769px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_VEN { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -443px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_VNM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2056px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_VUT { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1735px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_WSM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -170px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_YEM { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -2413px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ZAF { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1259px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ZMB { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1582px / auto no-repeat; width: 18px; height: 13px; }
+
+.flag_ZWE { background: url("//s.ytimg.com/yts/imgbin/www-flags-vflULqWkH.webp") 0px -1089px / auto no-repeat; width: 18px; height: 13px; }

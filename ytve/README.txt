@@ -1,0 +1,1 @@
+Historical interface extracted without changes. index.html is a byte-identical copy of offline.html. GitHub Pages can host these static files but cannot run the Python backend. Editing, preview and export are not verified online. Use the original Windows package for backend operation. No UI redesign.

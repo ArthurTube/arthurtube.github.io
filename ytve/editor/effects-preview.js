@@ -1,0 +1,6 @@
+/* New compatibility algorithms, not recovered YouTube shaders. */
+(function(root){
+const names=['None','Heat Map','Thermal','Black and White','Sepia','Negative','Pixelate','Cross Process','Cartoon','Vintage'];
+function apply(data,name,w,h){const a=data.data, src=new Uint8ClampedArray(a);for(let i=0;i<a.length;i+=4){let r=src[i],g=src[i+1],b=src[i+2],y=.299*r+.587*g+.114*b;switch(name){case 'Heat Map':case 'Thermal':{let t=y/255;const f=k=>255*Math.max(0,Math.min(1,1.5-Math.abs(4*t-k)));r=f(3);g=f(2);b=f(1);if(name==='Thermal') [r,b]=[b,r];break;}case 'Black and White':r=g=b=y;break;case 'Sepia':[r,g,b]=[.393*r+.769*g+.189*b,.349*r+.686*g+.168*b,.272*r+.534*g+.131*b];break;case 'Negative':r=255-r;g=255-g;b=255-b;break;case 'Cross Process':r=255*Math.pow(r/255,.8);g=255*Math.pow(g/255,1.3);b=b*.7+35;break;case 'Vintage':r=r*.8+40;g=g*.75+30;b=b*.65+25;break;case 'Cartoon':r=Math.round(r/51)*51;g=Math.round(g/51)*51;b=Math.round(b/51)*51;break;case 'Pixelate':{let p=i/4,j=(Math.floor(Math.floor(p/w)/8)*8*w+Math.floor((p%w)/8)*8)*4;[r,g,b]=[src[j],src[j+1],src[j+2]];break;}}a[i]=r;a[i+1]=g;a[i+2]=b;}return data;}
+root.OfflineEffects={names,apply};if(typeof module!=='undefined')module.exports=root.OfflineEffects;
+})(globalThis);

@@ -1,0 +1,7 @@
+@charset "utf-8";
+
+.goog-palette { cursor: default; outline: none; }
+
+.goog-palette-table { border: 1px solid rgb(102, 102, 102); border-collapse: collapse; margin: 5px; }
+
+.goog-palette-cell { border-width: 0px 1px 0px 0px; border-top-style: initial; border-bottom-style: initial; border-left-style: initial; border-top-color: initial; border-bottom-color: initial; border-left-color: initial; border-image: initial; border-right-style: solid; border-right-color: rgb(102, 102, 102); cursor: pointer; height: 18px; margin: 0px; text-align: center; vertical-align: middle; width: 18px; }

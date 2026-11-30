@@ -1,0 +1,311 @@
+@charset "utf-8";
+
+.yt-uix-button-hover-action-menu { border: none; padding: 0px 0px 3px; height: auto; opacity: 0; background: transparent; cursor: pointer; box-shadow: none; }
+
+.yt-uix-button-hover-action-menu:focus, .yt-uix-button-hover-action-menu:focus:hover { box-shadow: none; }
+
+.yt-uix-button-icon-hover-action-menu, .yt-uix-button-active .yt-uix-button-icon-hover-action-menu { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -636px -99px / auto no-repeat; width: 13px; height: 13px; }
+
+.hover-action-menu-trigger .yt-uix-button-hover-action-menu.yt-uix-button-active, .hover-action-menu-trigger:hover .yt-uix-button-hover-action-menu { opacity: 0.8; }
+
+.yt-uix-button-hover-action-menu .yt-uix-button-arrow, .yt-uix-button-dark-overflow-action-menu .yt-uix-button-arrow { display: none; }
+
+.yt-uix-button-dark-overflow-action-menu::before { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -926px -145px / auto no-repeat; width: 15px; height: 15px; }
+
+.yt-uix-button-dark-overflow-action-menu.yt-uix-button-active::before, .yt-uix-button-dark-overflow-action-menu:hover::before { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -417px 0px / auto no-repeat; width: 15px; height: 15px; }
+
+.yt-uix-button-menu-dark-overflow-action-menu { background-color: rgb(255, 255, 255); border-color: rgb(204, 204, 204); }
+
+.yt-uix-button-menu-dark-overflow-action-menu .yt-uix-button-menu-item { color: rgb(51, 51, 51); }
+
+.yt-uix-button-menu-dark-overflow-action-menu .yt-uix-button-menu-item:hover { color: rgb(255, 255, 255); background-color: rgb(51, 51, 51); }
+
+.yt-scrollbar ::-webkit-scrollbar { width: 9px; height: 9px; }
+
+.yt-scrollbar ::-webkit-scrollbar-thumb { background: rgb(204, 204, 204); }
+
+.yt-scrollbar ::-webkit-scrollbar-thumb:hover { background: rgb(119, 119, 119); }
+
+.yt-scrollbar-dark ::-webkit-scrollbar { width: 10px; height: 9px; }
+
+.yt-scrollbar-dark ::-webkit-scrollbar-track { border-left-color: rgb(67, 67, 67); background: rgb(67, 67, 67); box-shadow: rgb(67, 67, 67) 0px 0px 1px inset; }
+
+.yt-scrollbar-dark ::-webkit-scrollbar-thumb { border-left-color: rgb(142, 142, 142); background: rgb(142, 142, 142); }
+
+.yt-scrollbar-dark ::-webkit-scrollbar-track:hover { box-shadow: rgb(0, 0, 0) 0px 0px 1px inset; }
+
+.yt-scrollbar-dark ::-webkit-scrollbar-thumb:hover { background: rgb(27, 27, 27); }
+
+.yt-scrollbar-wide ::-webkit-scrollbar { width: 18px; }
+
+.branded-page #content { width: auto; }
+
+.guide-header p { margin: 10px 0px; }
+
+.guide-header h3 { padding-right: 0px; font-weight: normal; }
+
+.display-name:hover { text-decoration: none; }
+
+.signup-promo { padding: 7px 17px 18px; }
+
+.guide-section.signup-promo { padding: 0px; line-height: 1.3em; }
+
+#guide-subscription-suggestions-section { margin-bottom: 0px; }
+
+.guide-footer { padding: 15px 12px 0px; font-size: 11px; }
+
+a.guide-item { text-decoration: none; }
+
+.guide-item .guide-my-channel-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -442px -127px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-my-channel-icon, .guide-item.guide-item-selected .guide-my-channel-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -395px -237px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-history-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -378px -50px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-history-icon, .guide-item.guide-item-selected .guide-history-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -515px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-movies-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -129px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-movies-icon, .guide-item.guide-item-selected .guide-movies-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -201px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-music-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -618px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-music-icon, .guide-item.guide-item-selected .guide-music-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -323px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-watch-later-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -134px -221px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-watch-later-icon, .guide-item.guide-item-selected .guide-watch-later-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -392px -92px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-unlimited-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") 0px -193px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-unlimited-icon, .guide-item.guide-item-selected .guide-unlimited-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -675px -172px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-video-youtube-red-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -82px -28px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-video-youtube-red-icon, .guide-item.guide-item-selected .guide-video-youtube-red-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -479px -112px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-youtube-red-originals-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -362px -213px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-unplugged-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -743px -232px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-unplugged-icon, .guide-item.guide-item-selected .guide-unplugged-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -901px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-uploads-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -442px -41px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-uploads-icon, .guide-item.guide-item-selected .guide-uploads-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -479px -88px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-purchases-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -31px -217px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-purchases-icon, .guide-item.guide-item-selected .guide-purchases-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -442px -89px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-what-to-watch-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -82px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-what-to-watch-icon, .guide-item.guide-item-selected .guide-what-to-watch-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -571px -173px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-my-subscriptions-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -751px -88px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-my-subscriptions-icon, .guide-item.guide-item-selected .guide-my-subscriptions-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -228px -20px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-playlists-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -479px -64px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-playlists-icon, .guide-item.guide-item-selected .guide-playlists-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -418px -92px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-social-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -771px -176px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-social-icon, .guide-item.guide-item-selected .guide-social-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -881px -232px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-builder-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -699px -126px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-builder-icon, .guide-item.guide-item-selected .guide-builder-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -176px -140px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-subscription-manager-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -605px -119px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-subscription-manager-icon, .guide-item.guide-item-selected .guide-subscription-manager-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -442px 0px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-likes-playlist-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -294px -134px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-likes-playlist-icon, .guide-item.guide-item-selected .guide-likes-playlist-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -933px -232px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-mix-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -442px -65px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-mix-icon, .guide-item.guide-item-selected .guide-mix-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -675px -124px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item .guide-trending-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -563px -232px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item:hover .guide-trending-icon, .guide-item.guide-item-selected .guide-trending-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -176px -92px / auto no-repeat; width: 20px; height: 20px; }
+
+.guide-item, .guide-view-more { display: block; position: relative; border: none; height: 28px; background: none; font-size: 13px; }
+
+button.guide-view-more { width: 100%; }
+
+.guide-item { color: rgb(34, 34, 34); }
+
+.guide-item.has-subtitle { height: 36px; }
+
+.guide-item { outline-offset: -5px; overflow: hidden; }
+
+.page-loaded .guide-item { transition: height 0.4s ease; }
+
+.guide-item.guide-item-collapsed { height: 0px; }
+
+.guide-item:hover { text-decoration: none; }
+
+.guide-channels-list .guide-view-all a { width: 160px; color: rgb(118, 118, 118); font-size: 11px; text-align: center; display: inline-block; }
+
+.guide-view-more { color: rgb(118, 118, 118); padding-left: 35px; text-align: left; }
+
+.guide-item-subtitle { color: rgb(118, 118, 118); margin-left: 35px; width: 140px; font-size: 11px; overflow: hidden; white-space: nowrap; word-wrap: normal; text-overflow: ellipsis; }
+
+.guide-item-selected .guide-item-subtitle { color: rgb(255, 255, 255); }
+
+#guide .yt-deemphasized-text { color: rgb(118, 118, 118); }
+
+.guide-flyout-trigger.on-hover, .guide-item:hover, .guide-item:hover .yt-deemphasized-text, .guide-collapsible-item .yt-uix-expander-head:hover { background: rgb(68, 68, 68); color: rgb(255, 255, 255); }
+
+.guide-item.guide-item-selected, .guide-item.guide-item-selected:hover, .guide-item.guide-item-selected .yt-deemphasized-text, .guide-item.guide-item-selected:hover .yt-deemphasized-text { background: rgb(204, 24, 30); color: rgb(255, 255, 255); }
+
+#guide-container .guide-item.guide-item-selected { font-weight: 500; text-shadow: rgba(0, 0, 0, 0.247059) -1px -1px 0px; }
+
+.guide-item .display-name { display: inline-block; overflow: hidden; white-space: nowrap; word-wrap: normal; text-overflow: ellipsis; }
+
+.ie .guide-item .display-name span { line-height: 24px; }
+
+.guide-item .display-name { width: 110px; margin-left: 6px; line-height: 20px; }
+
+.guide-item .guide-count, .guide-badge-live { position: absolute; right: 6px; padding: 0px 4px; height: 100%; background: none; }
+
+.guide-item .guide-count { color: rgb(118, 118, 118); font-size: 11px; }
+
+.guide-item.guide-item-selected .guide-count { font-weight: normal; color: rgb(255, 255, 255); }
+
+.guide-item:hover .guide-count { color: rgb(255, 255, 255); }
+
+.guide-badge-live .yt-valign-container { background: rgb(230, 33, 23); height: 8px; width: 8px; border-radius: 4px; }
+
+.guide-flyout-container { position: relative; }
+
+.guide-flyout { border: 1px solid rgb(227, 227, 227); padding: 12px; box-shadow: rgba(0, 0, 0, 0.0980392) 5px 10px 15px 5px; }
+
+.guide-flyout-visibility { width: 210px; position: fixed; bottom: 0px; left: 0px; visibility: hidden; }
+
+.guide-flyout-visibility.flyout-shown { visibility: visible; }
+
+.guide-flyout-iframe-mask { z-index: 1999999998; }
+
+.guide-flyout-container .guide-channels-list { min-height: 0px; }
+
+.guide-flyout-view-more-icon { margin-left: 2px; background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -503px -88px / auto no-repeat; width: 4px; height: 7px; }
+
+.rtl .guide-flyout-view-more-icon { margin-left: 2px; background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -898px -200px / auto no-repeat; width: 4px; height: 7px; }
+
+.guide-flyout-trigger.on-hover .guide-flyout-view-more-icon, .guide-flyout-trigger.guide-item-selected .guide-flyout-view-more-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -636px -88px / auto no-repeat; width: 4px; height: 7px; }
+
+.rtl .guide-flyout-trigger.on-hover .guide-flyout-view-more-icon, .rtl .guide-flyout-trigger.guide-item-selected .guide-flyout-view-more-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -512px -127px / auto no-repeat; width: 4px; height: 7px; }
+
+#guide-channels { width: auto; }
+
+.guide-section-separator { margin: 8px 15px 8px 4px; border-bottom: 1px solid rgb(226, 226, 226); }
+
+#branded-page-header-container { overflow: visible; border-top-left-radius: 0px; }
+
+#guide-container.channels { z-index: 2; }
+
+.guide-item .thumb { margin-left: 6px; margin-right: 0px; vertical-align: bottom; }
+
+.guide-item .display-name { vertical-align: bottom; }
+
+.guide-channels-content { position: relative; }
+
+.guide-channels-list { position: relative; clear: both; overflow: hidden; width: 197px; }
+
+.guide-channels-list:hover { overflow-y: auto; }
+
+.guide-channels-list .yt-spinner { font-size: 11px; }
+
+.guide-channels-list .guide-channel.yt-uix-expander { height: auto; }
+
+.guide-channels-list .guide-channel a { position: relative; }
+
+.guide-channels-list .guide-item { width: 184px; }
+
+.guide-channels-list a.guide-item { display: block; white-space: nowrap; }
+
+.guide-item .display-name.no-count { width: 140px; }
+
+.polymer-guide-item-height { height: 48px; }
+
+#guide-subscriptions-promo.default-promo { margin-right: 10px; padding: 5px; border: 1px solid rgb(204, 204, 204); opacity: 0.6; cursor: pointer; border-top-left-radius: 3px; }
+
+#guide-subscriptions-promo.default-promo:hover { opacity: 1; }
+
+.guide-subscriptions-promo-tooltip { display: none; position: absolute; top: 0px; bottom: 0px; left: 0px; right: 0px; border-width: 1px; border-style: solid; border-color: rgb(111, 159, 207) rgb(95, 143, 191) rgb(95, 143, 191); border-image: initial; margin: 0px; font-size: 11px; text-align: center; background: rgb(104, 152, 201); color: rgb(255, 255, 255); opacity: 0.97; border-bottom-left-radius: 2px; border-bottom-right-radius: 2px; }
+
+.guide-subscriptions-promo-tooltip p { position: absolute; top: 50%; margin: -30px 15px 0px; font-size: 12px; font-weight: 500; text-shadow: rgba(1, 1, 1, 0.498039) 0px 1px; }
+
+.filter-match { font-weight: 500; color: rgb(0, 0, 0); }
+
+.guide-item:hover .filter-match { color: rgb(255, 255, 255); }
+
+#guide-subscriptions-section:hover .guide-subscriptions-promo-tooltip { display: block; }
+
+#guide-subscriptions-section:hover #guide-subscriptions-promo .yt-uix-button { border-bottom-left-radius: 0px; border-bottom-right-radius: 0px; }
+
+#guide-subscriptions-promo .subscriptions-wrapper { position: relative; }
+
+#guide-subscriptions-promo .yt-uix-button { display: block; text-align: center; }
+
+#guide-subscriptions-section { position: relative; }
+
+li.guide-section h3 { margin: 0px 5px; padding: 1px 0px 8px; line-height: 13px; font-size: 11px; font-weight: 500; text-transform: uppercase; width: 155px; color: rgb(204, 24, 30); overflow: hidden; white-space: nowrap; word-wrap: normal; text-overflow: ellipsis; display: block; }
+
+li.guide-section h3 a { width: 155px; color: rgb(204, 24, 30); overflow: hidden; white-space: nowrap; word-wrap: normal; text-overflow: ellipsis; display: block; }
+
+li.guide-section.without-filter h3, li.guide-section.without-filter h3 a { width: 135px; }
+
+#guide-manage-section { margin-bottom: 0px; }
+
+.guide-sort-container { margin: 0px; float: right; }
+
+.guide-sort-container .yt-uix-button-menu .yt-uix-button-menu-item { padding-left: 23px; }
+
+.guide-item .system-icon { height: 18px; width: 18px; background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -323px -24px no-repeat; }
+
+.guide-header .guide-item a:hover { text-decoration: none; }
+
+.guide-channel.yt-uix-expander { position: relative; }
+
+.subscription-picker-header { display: inherit; border-bottom: 1px solid rgb(220, 220, 220); }
+
+.subscription-picker-header .yt-uix-button-epic-nav-item { margin-left: 7px; margin-right: 7px; }
+
+.subscription-search-container { float: right; }
+
+.subscription-search { vertical-align: middle; display: inline-block; }
+
+.subscription-search-input { width: 150px; font-size: 1em; }
+
+.subscription-search-clear { visibility: hidden; position: relative; top: 3px; right: 22px; vertical-align: middle; }
+
+.subscription-search-clear .clear-icon { background: url("//s.ytimg.com/yts/imgbin/www-hitchhiker-vflXBOoAR.webp") -60px -51px / auto no-repeat; width: 14px; height: 13px; }
+
+.yt-dialog .subscription-picker-list-container, .yt-dialog .selected-channel-list-container { position: relative; height: 300px; width: 650px; }
+
+.yt-dialog .subscription-picker-list { max-height: 300px; overflow: hidden; }
+
+.yt-dialog .subscription-picker-list:hover { overflow-y: auto; }
+
+.subscription-list-item { float: left; cursor: pointer; width: 88px; margin: 2px; padding: 5px 5px 40px; border: 1px solid transparent; }
+
+.subscription-list-item:hover { background-color: rgb(246, 246, 246); border-color: rgb(206, 206, 206); border-radius: 2px; }
+
+.subscription-list-item .qualified-channel-title { margin-top: 4px; text-align: center; line-height: 1.2em; font-size: 12px; font-weight: 500; }
+
+.subscription-list-item .thumb-wrapper { position: relative; }
+
+.subscription-list-item .thumb { margin: 0px; }
+
+.subscription-picker-list-container .subscription-list-item.selected.saved { display: none; }
+
+.subscription-list-item .add-badge, .subscription-list-item .added-badge, .subscription-list-item .remove-badge { display: none; position: absolute; left: 0px; bottom: 0px; padding: 3px 0px; width: 100%; font-weight: 500; background-color: rgb(0, 0, 0); opacity: 0.8; color: rgb(255, 255, 255); text-align: center; overflow: hidden; white-space: nowrap; word-wrap: normal; text-overflow: ellipsis; }
+
+.subscription-list-item:not(.selected):hover .add-badge, .subscription-list-item.selected:hover .remove-badge, .subscription-list-item.selected:not(:hover) .added-badge { display: inherit; }
