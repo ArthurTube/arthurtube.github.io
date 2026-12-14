@@ -1,0 +1,7 @@
+Arthur Tube website — ParrotPatch update
+
+Extract this ZIP locally. In the existing GitHub Pages repository, replace the root index.html with the supplied index.html and upload the entire ParrotPatch folder. Commit changes to the branch that serves your website. Do not delete unrelated files or folders.
+
+Expected project path after publishing: /ParrotPatch/ (case sensitive). The previous site is preserved except for added links, project entries and latest-update text. This is an incremental update, not a full backup of the website.
+
+Release files are unchanged from the previously built RC1. This is a launcher-only candidate; no original Mindmaker installer or proprietary DLLs are bundled. The setup is unsigned, Windows testing is pending.
