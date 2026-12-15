@@ -1,0 +1,40 @@
+PARROTPATCH RC5 — RECOVERED PHASES
+Created by Arthur Tube © 2026
+10/22 phases located; 12 not located, not proven deleted.
+Phase 14 identified by its internal README, not the archive filename.
+ZIP CRC checks are not authenticity or Windows-runtime tests.
+
+Phase 01: NOT LOCATED
+Phase 02: NOT LOCATED
+Phase 03: NOT LOCATED
+Phase 04: NOT LOCATED
+Phase 05: NOT LOCATED
+Phase 06: NOT LOCATED
+Phase 07: NOT LOCATED
+Phase 08: NOT LOCATED
+Phase 09: NOT LOCATED
+Phase 10: NOT LOCATED
+Phase 11: NOT LOCATED
+Phase 12: NOT LOCATED
+Phase 13: ProdyParrot_Phase13_Native_Recovery.zip | 8 members | SHA256 c14617dd0342f837fa9abb169c387e0bea405ca478b0320d9a7f417379c70fdf | ZIP CRC PASS
+Phase 14: ProdyParrot_2.0_Value_Edition_Native_Windows11_RC.zip | 121 members | SHA256 c5834926869c8cb9a2373638ee444016e13c9943b5e05e96e9e4bdac58c06232 | ZIP CRC PASS
+Phase 15: ProdyParrot_Phase15_Native_Debugging.zip | 14 members | SHA256 df08e30092e2d9b23777cd934327066b3ab420eb8ffe66581862570c71af8cc9 | ZIP CRC PASS
+Phase 16: ProdyParrot_Phase16_AnimChar_Repair.zip | 14 members | SHA256 8657f73650b36baafc87bf7eadec2d953bc429637feadd449ae6f17122facdc5 | ZIP CRC PASS
+Phase 17: ProdyParrot_Phase17_Runtime_Monitor.zip | 6 members | SHA256 676741de63027c889c33e5ababef02f7b70eb99f14f8666451c2ac0b6a52f97f | ZIP CRC PASS
+Phase 18: ProdyParrot_Phase18_Animation_Engine_Repair.zip | 16 members | SHA256 4b62e5d751594d2b5438a4b09d65808a7b1b1d065178f2839ec68cffb86e4dc1 | ZIP CRC PASS
+Phase 19: ProdyParrot_Phase19_Speech_Lifetime_Investigation.zip | 20 members | SHA256 d1410ddc9b44bd6cfb61e8dddcff67331072ac1a895b61077d8975a394675c1a | ZIP CRC PASS
+Phase 20: ProdyParrot_Phase20_Debugger_Diagnostics.zip | 7 members | SHA256 45e53053e632b88e7437f0545e9c3d4112fdf19b603ea8e500662e0d789bedd6 | ZIP CRC PASS
+Phase 21: ProdyParrot_Phase21_Profile_Investigation.zip | 7 members | SHA256 a5a8119f81b76f0c0ff0c2e3e771bf4ef5830ab4645a94c8e6ebba39d5ac306f | ZIP CRC PASS
+Phase 22: ProdyParrot_Phase22_CMD_Setup.zip | 8 members | SHA256 8f6e9bbb860b4c8ca27b8d1cb4181695ff6f09e568270993553cc490ce9726a5 | ZIP CRC PASS
+Additional: ArthurTube_ParrotPatch_Website_Update.zip | SHA256 88e0956d13cd992d081081f94409e7ede97cd822bb78834cf0576aa9138dcc87 | ZIP CRC PASS
+Additional: ParrotPatch_v1.0_RC4_Source.zip | SHA256 a037b5070ebf2f237da06ccb7122c58dc2efba146e06f255985a53b14e46595a | ZIP CRC PASS
+Additional: ProdyDumps.zip | SHA256 51f239663ea34b03a18e8b1b2743515fb36f3922b9c7f4f126c39c89cdc56d13 | ZIP CRC PASS
+Additional: ProdyParrot_Phase22_Profile_Compatibility.zip | SHA256 7cb385fae82622d9dcadaae40378a8b977b20545c6cc561bcac58d4c33b9f6b2 | ZIP CRC PASS
+
+V2.4.3/2.4.4: previously reported installed repairs; original release payloads not recovered in these archives.
+Recovered Phase 14 ASR backup inventory documents zero-byte Rec1532.exe and windspli.dll placeholders in one old backup; never install those.
+V3.1 VM integration is historical only; not used in RC5.
+
+Revision B: surviving individual Phase 10 inspection script, Phase 11 ASR hash inventory and Phase 12 source inventory are present in the conversation filesystem. They are evidence artifacts, not recovered complete releases. Complete Phase 1–12 packages remain unlocated. Reviewed 29 archive scans including nested archives (deduplicated nested archives by hash, maximum nesting depth two); located only zero-byte windspli.dll and Rec1532.exe entries. Phase 18 and 19 README files explicitly describe diagnostic builds rather than further verified repairs. No additional binary repair payload recovered.
+
+Revision C: both 89,600-byte Phase 16 members in the recovered private archive were hash verified. User audit confirms the V2.4.4 repair hash is present on their computer; no public V2.4.4 repair payload is included. Keep the privately held archive separate from the public setup.

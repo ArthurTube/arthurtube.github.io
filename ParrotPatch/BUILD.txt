@@ -1,0 +1,2 @@
+Go 1.23.2: go test -v ./...; go vet ./...; GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o ParrotPatch_RC5_Setup.exe .
+Linux host; Windows runtime not tested.

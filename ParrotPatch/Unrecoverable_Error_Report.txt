@@ -1,0 +1,13 @@
+PARROTPATCH RC5 — UNRECOVERABLE ERROR REPORT
+“Your Assistant has detected an unrecoverable error and must be shut down.”
+Phase 15 archived findings identify the original TermHand.dll error handler. Neither of the two analyzed dumps captured the originating exception record. Do not alter the handler. The recovered ProdyDumps.zip contains three process dumps; no new live debugging performed here.
+Phase 16: experimental animation compatibility repair, recovered original and repaired DLLs; both SHA-256 values recalculated from archive bytes. User previously installed this repair. It is not bundled in the public release. RC5 provides an explicit, hash-checked local import and original backup/rollback workflow; Windows execution of this new workflow remains untested.
+Phase 18 archived evidence: 120.867 seconds of monitored process presence, not proof of functional speech or continuous animation. No new repair established.
+Phase 19: speech-engine access violations were reported; root cause and permanent speech repair remain unresolved. No replacement speech engine or speculative repair is included.
+Phase 20: Full PageHeap was used diagnostically. It can change memory usage and timing and does not establish memory safety. RC4 operation was reported with it enabled on the repaired machine.
+Phase 22: original startup PATH and working-directory setup; profile comparison does not prove full application profile validity.
+Result: RC5 does not suppress the original error. It cannot be claimed to eliminate it on a fresh installation. Further Windows validation required.
+
+Revision B: the Phase 14 static preflight now rejects absent or invalid core components; original dependency recovery can restore absent files that match six known original hashes. Neither improvement proves that the fatal application error has been eliminated. No new binary memory-lifetime repair developed. Prior Phase 16 import remains experimental; missing V2.4.3/V2.4.4 payloads and Windows runtime validation remain blockers.
+
+Revision C: Restoring the existing verified experimental Phase 16 repair is supported; this does not prove the fatal error is fixed. The latest user audit demonstrates the original animation DLL was restored by reinstall, not a new crash. Test the original assistant after import with its existing diagnostic configuration. Record actual errors rather than assuming a fix.

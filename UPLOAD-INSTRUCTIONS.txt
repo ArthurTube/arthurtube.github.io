@@ -1,7 +1,13 @@
-Arthur Tube website — ParrotPatch update
+PARROTPATCH 1.0 RC5 — REVISION C
+Created by Arthur Tube
 
-Extract this ZIP locally. In the existing GitHub Pages repository, replace the root index.html with the supplied index.html and upload the entire ParrotPatch folder. Commit changes to the branch that serves your website. Do not delete unrelated files or folders.
+1. Back up the existing ParrotPatch folder in your GitHub Pages repository.
+2. Upload or replace the contents of the ParrotPatch folder from this ZIP in the existing /ParrotPatch/ directory. Do not replace the main website index.html.
+3. Commit the changes to the branch and directory used by GitHub Pages.
+4. After deployment, open https://arthurtube.github.io/ParrotPatch/ and verify the Revision C label, downloads and checksums.
+5. Keep earlier releases as separate rollback copies.
 
-Expected project path after publishing: /ParrotPatch/ (case sensitive). The previous site is preserved except for added links, project entries and latest-update text. This is an incremental update, not a full backup of the website.
+The video URL has not been supplied. The site contains no embedded video or invented link.
+No proprietary DLL or Phase 16 repair archive is included. Revision C remains experimental. This package does not publish the live website.
 
-Release files are unchanged from the previously built RC1. This is a launcher-only candidate; no original Mindmaker installer or proprietary DLLs are bundled. The setup is unsigned, Windows testing is pending.
+Packaging update: includes optional Apply-Phase16.ps1 in the site and both ZIP downloads. The executable is unchanged. Upload the helper and updated checksums/archives together.
