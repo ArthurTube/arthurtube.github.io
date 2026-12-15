@@ -1,21 +1,24 @@
+go version go1.23.2 linux/amd64
 === RUN   TestDigestAndLabel
 --- PASS: TestDigestAndLabel (0.00s)
 === RUN   TestRejectWrongSource
 --- PASS: TestRejectWrongSource (0.00s)
 === RUN   TestArchiveMemberChecks
---- PASS: TestArchiveMemberChecks (0.00s)
+--- PASS: TestArchiveMemberChecks (0.01s)
 === RUN   TestArchiveRejectsUnverifiedPayload
 --- PASS: TestArchiveRejectsUnverifiedPayload (0.00s)
 === RUN   TestPrivatePhase16Archive
 Authorized local Phase 16 archive: both recorded DLL hashes verified. No archive scripts executed.
---- PASS: TestPrivatePhase16Archive (0.00s)
+--- PASS: TestPrivatePhase16Archive (0.01s)
 === RUN   TestPreflightMissingEmptyInvalidAndComplete
 --- PASS: TestPreflightMissingEmptyInvalidAndComplete (0.00s)
 === RUN   TestRestoreMissingPreservesExistingAndRejectsInvalid
 --- PASS: TestRestoreMissingPreservesExistingAndRejectsInvalid (0.00s)
+=== RUN   TestSuiteInventoryCandidatesAndDuplicates
+--- PASS: TestSuiteInventoryCandidatesAndDuplicates (0.00s)
+=== RUN   TestSuiteDoesNotFollowSymlink
+--- PASS: TestSuiteDoesNotFollowSymlink (0.00s)
 PASS
-ok  	parrotpatch	0.017s
-Windows amd64 cross-compilation: PASS
-Windows amd64 go vet: PASS
-Private archive extraction test only stages a verified local file, never installs it.
-Actual Windows execution: NOT TESTED.
+ok  	parrotpatch	0.036s
+go vet: PASS
+/mnt/data/rc5_suite/release/ParrotPatch_RC5_Setup.exe: PE32+ executable for MS Windows 6.01 (console), x86-64, 8 sections

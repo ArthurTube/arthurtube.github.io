@@ -22,6 +22,9 @@
 - Seven offline tests passed, including private archive staging and cleanup; Windows runtime untested.
 - Latest user audit confirms the original animation baseline and the recorded V2.4.4 windspli hash. Neither speech DLLs nor profiles are changed by animation import.
 
-
-### RC5 Revision C — website packaging update
-- Added optional Apply-Phase16.ps1 wrapper to the setup and source archives. It delegates to the existing hash-verified local archive import and audit. Installer executable unchanged; Windows wrapper execution pending. No proprietary payload included.
+## RC5 Revision D — 2026-12-14
+- Add suite discovery and explicit native launch commands for unique x86 candidates; do not guess a standalone Treasure Chest executable.
+- Add per-user companion application shortcuts with unrelated shortcuts preserved.
+- Detect adjacent private Phase 16 ZIP when double-click setup sees the original animation baseline; retain explicit repair confirmation and existing verified local import.
+- Do not enable automatic public repair downloads without redistribution permission.
+- Revision C user logs confirm the local repair import passed and the subsequent launch worked. Revision D Windows runtime not tested.
