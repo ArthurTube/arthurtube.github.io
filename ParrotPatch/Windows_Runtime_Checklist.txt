@@ -1,0 +1,128 @@
+# Revision K — investigation candidate (not a functional compatibility release)
+Created by Arthur Tube © 2026 — December 15, 2026
+
+Revision J source, installer, setup ZIP and website SHA-256 checks passed. Latest Windows evidence confirms setup, 7/7 static paths, profile backup (four files), and explicit UAC handling. Engine Manager still fails even elevated. Normal startup may return error 740; Classic visual request is unverified. No Windows runtime available in build environment.
+
+NEW: `profile-compare "<private profile backup directory>"` compares installation .aut copies against same-name VirtualStore copies, reporting SHA-256, sizes and differing bytes without printing contents, overwriting originals or choosing a valid profile. The actual four files were not supplied; no profile repair is asserted. Reports are written locally in %LOCALAPPDATA%\ParrotPatch. Only installation-side names are enumerated. `engine-inventory` checks the specific historical Playground ProgID (ScriptAssistantControl.ProdyParrot) in both user/machine and 32/64-bit registry views. It is not an Engine Manager activation test and makes no registry changes. Use actual startup evidence for a repair, not inferred registry changes.
+
+TEST PLAN: retain J if no additional collection needed; run K commands directly from extracted folder without installing K. Close original and old launcher normally, retain profile backups. On a normal CMD use profile-compare with the J backup folder. Run engine-inventory. Use official Microsoft Process Monitor (https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) to capture only one startup attempt; include process names Parrot.exe, AudioMixerServer.exe, Rec1532.exe, TOSEXE.EXE. Stop when error dialog appears, save the filtered CSV/PML locally; inspect before sharing. Missing-name results often represent normal lookup fallbacks, not proof of root cause. Do not disable UAC or security software. No system DLL replacement, new proprietary files, VM or speech engine replacement. Existing PageHeap not changed by the new commands.
+
+BLOCKERS: no current profile bytes or startup trace, no original Mindmaker source, no Windows runtime. Engine Manager, microphone, Hot Spot, animation, and Classic rendering are unresolved. This is a developer/test candidate, not a completed repair; do not announce a fully functional release. See K_Historical_Recovery.txt for historical recovery details.
+
+--- Prior revision documentation (historical, superseded by K where different) ---
+REVISION J — WINDOWS TEST CHECKLIST (all J runtime items pending)
+[ ] Version and file SHA-256 match J
+[ ] Install exits 0; 7/7 exact paths; previous repairs preserved
+[ ] compat-settings runs; record existing token role and matching registry layer values
+[ ] Legacy launcher closed; profile-backup completes and manifest verifies
+[ ] Normal Classic startup or clear 740 guidance without UAC
+[ ] Only if necessary: UAC option cancels without launch when ELEVATE not entered or consent declined
+[ ] Only if explicitly chosen: UAC-approved same-account Classic launch; child result recorded
+[ ] Compare Modern at same privilege level; record appearance and original settings
+[ ] Engine Manager initializes; Arthur.aut loads without losing settings
+[ ] Actual microphone capture with explicit CAPTURE consent succeeds; signal detected
+[ ] Original microphone button, Hot Spot, continuous speech recognition, custom commands and smooth animations work
+[ ] All seven original applications function; Playground original argument preserved
+[ ] Repeated startup, normal shutdown and extended session stable
+No check is passed merely because setup or child exits zero. Stop on errors. See J_Release_Notes.txt.
+
+--- Historical records ---
+REVISION I — WINDOWS VALIDATION (all pending)
+[ ] version prints Revision I; install returns 0.
+[ ] Original hashes, Phase 16, V2.4.4 and seven apps remain detected.
+[ ] profile-backup completes and manifest lists Arthur.aut if present.
+[ ] Old launcher conflict is reported without terminating anything.
+[ ] launch-classic starts; record actual visual behavior and whether flag appears effective.
+[ ] launch-modern starts under identical settings; record differences.
+[ ] Arthur.aut loads; training and custom commands retained.
+[ ] Engine Manager initializes.
+[ ] Actual microphone capture works with explicit consent.
+[ ] Original microphone button responds.
+[ ] Hot Spot enables without fatal error.
+[ ] Original speech recognition works continuously.
+[ ] Smooth animation, normal shutdown and repeated launches.
+[ ] Extended stability and separate clean-install testing.
+
+--- HISTORICAL CHECKLISTS ---
+
+PARROTPATCH RC5 — REVISION H (takes precedence)
+Revision H (2026-12-15): recovered Revision G source and website; validated hashes. G Windows installation and 24/24 format queries confirmed by user log. Added explicit-consent x86 WinMM microphone capture and bounded runtime-watch. Manual reversible legacy shortcut isolation and optional PageHeap comparison documented. No confirmed microphone, Hot Spot, speech recognition or animation repair. Windows execution of H and embedded C# compilation pending. Phase 14/16 unchanged.
+
+[ ] H version and install exit 0
+[ ] 7/7 suite candidates; previous hashes unchanged
+[ ] Capture consent cancellation tested; no microphone open
+[ ] Capture with consent completes; WHDR_DONE, sample count and signal levels recorded
+[ ] Runtime-watch baseline and optional microphone/Hot Spot observation saved
+[ ] Old launcher isolated and rollback documented
+[ ] Microphone button functional
+[ ] Hot Spot activation functional
+[ ] Recognition and training work
+[ ] Animations responsive; extended stability verified
+[ ] Companion apps tested separately
+[ ] Fresh installation verified separately
+
+
+--- HISTORICAL RECORDS ---
+REVISION G — DECEMBER 15, 2026 (current addendum; takes precedence over historical text below)
+PARROTPATCH 1.0 RC5 — REVISION G (experimental runtime investigation)
+Created by Arthur Tube © 2026 | December 15, 2026
+
+USER-REPORTED WINDOWS RESULTS FOR REVISION F
+Windows 11 Pro x64 build 28000.3784; setup and diagnostics exit 0; seven original application paths detected. Phase 14 static preflight passed; Phase 16 and V2.4.4 hashes present. Native startup reached. Microphone button unresponsive, animation nearly frozen, Hot Spot activation immediately produces unrecoverable-error dialog. The earlier 0xC0000005 launcher report has no identified faulting module. Separate PsychApp.exe event reports 0xC0000002 in KERNELBASE.dll. These are not proof of a shared cause.
+
+IMPLEMENTED IN G
+- Original Playground launcher argument restored: /assistant "ScriptAssistantControl.ProdyParrot". This is based on the original installed shortcut in the user's Revision F report, not speculative.
+- New audio-probe command runs 32-bit Windows PowerShell and queries WinMM device count and PCM mono format support (8/16 bits, several common rates) without opening or recording from an input device. Successful query does not demonstrate actual capture or Parrot permission or ASR initialization. See https://learn.microsoft.com/en-us/windows/win32/api/mmeapi/nf-mmeapi-waveinopen
+- New runtime-snapshot command reports relevant processes, CPU time, working set, handle and thread counts, window responsiveness, audio services and read-only PageHeap registry hints. It does not capture memory, stacks or audio. No event or process observed is not proof of absence.
+- Existing diagnostics now include Run-Parrot.exe crash event name. G-specific launcher and companion shortcuts are distinct; prior shortcuts remain for rollback.
+- No changes to Phase 14, Phase 16, proprietary files, speech engine, profiles or system theme. No automatic PageHeap changes beyond existing optional installation behavior.
+
+HISTORICAL RECOVERY
+Recovered Revision F source from Library; exact SHA-256 matches F manifest. Reopened Phase 15, 18, 19, 20 archives. Phase 15 findings identify the error reporter, but both historical dumps lacked exception records. Phase 18 and 19 READMEs explicitly describe diagnostic builds and unresolved animation/speech failures. Phase 19 describes historical speech component faults, but their relationship to current Hot Spot failure is unverified. Phase 20 is a diagnostic runner, not repair. No original proprietary DLLs or older diagnostic executables included in G release. Previous recovered inventory remains as historical record. Phase 1–12 complete packages and V2.4.4 release payload remain unlocated.
+
+WINDOWS TEST PLAN (normal, non-admin CMD, same user)
+1. Close Parrot normally. Preserve existing profiles, original installation and rollback backups. Confirm Windows input meter independently using start ms-settings:sound and desktop microphone access using start ms-settings:privacy-microphone. No system theme change required.
+2. Run ParrotPatch_RC5_Setup.exe version; audit; install. Do not import Phase 16 again when already detected. Keep existing PageHeap settings for the initial comparison.
+3. Run ParrotPatch_RC5_Setup.exe audio-probe. Review report. The report identifies supported legacy formats, not the exact ASR requested format.
+4. In one CMD launch ParrotPatch_RC5_Setup.exe launch parrot. In another normal CMD from the same extracted directory run ParrotPatch_RC5_Setup.exe runtime-snapshot once at idle, again when microphone button is unresponsive, and once before Hot Spot. If willing to reproduce the known failure, save your work, enable Hot Spot once and run runtime-snapshot and diagnostics after the dialog appears, before dismissing if possible. Do not loop repeated crashes. If system instability occurs, stop.
+5. Record whether typed speech works, whether animation is responsive, whether Windows input meter moves, and exact times. Review reports for private paths before sharing. Use explorer "%LOCALAPPDATA%\ParrotPatch" to locate reports.
+6. Test Playground from a normal CMD with launch playground; verify original assistant integration. Test all other companion apps separately; no functionality claim follows from detection alone.
+7. Optional obsolete shortcut migration (manual, reversible): run diagnostics and review the exact shortcut targets. For a shortcut targeting old Run-Parrot.exe, back up the .lnk to a folder outside Startup before removing it from Startup (requires authorization for shared Startup). Do not delete Run-Parrot.exe or other shortcuts. Open the shared Startup folder with shell:common startup via Win+R; the user Startup folder is shell:startup. Use the current RC5 shortcut manually. Restore the backed-up .lnk to its original folder to undo. Old companion shortcuts may be retained; prefer the new RC5 G-specific ones. No automatic migration performed.
+8. Compare PageHeap overhead only as a separate controlled test with official debugger tools and a recorded reversible baseline, after the immediate fault is diagnosed. Full PageHeap is diagnostic, not a permanent repair. No change is made by new probes.
+
+LIMITATIONS
+G fixes a concrete launcher argument defect, not the microphone, animation or Hot Spot engine. No Windows runtime available in build environment. PowerShell commands and WinMM query execution untested on Windows. No native component patch is justified by current evidence. No RC6. Classic/DWM rendering modes remain research only. No website deployment. Installer unsigned.
+
+--- HISTORICAL RECORD ---
+ParrotPatch 1.0 RC5 — Revision F (diagnostic candidate)
+Created by Arthur Tube © 2026 | December 15, 2026
+
+[ ] Before install: version and diagnostics report created; review shortcut targets and installed CMD hash.
+[ ] After install: F banner, Phase 16 and V2.4.4 hashes, preflight and seven exact paths.
+[ ] Normal-user launch; compare original animations/transparency, menu and window redraw, original speech and commands.
+[ ] Record actual Windows version, theme, display scaling and graphics driver; if using different existing display settings, compare naturally occurring behavior, one variable at a time.
+[ ] Test each companion independently; normal shutdown and repeated launch.
+[ ] Extended normal usage and profile persistence on existing installation; separately test clean installation.
+[ ] If an application crashes during normal use, collect diagnostics, record Event ID 1000 timestamp, app/module and exception code; retain logs.
+[ ] Confirm no modifications of original DLLs/profiles by diagnostic command.
+All Windows items pending; do not mark PASS until observed.
+
+--- Revision E historical documentation below ---
+
+PARROTPATCH RC5 REVISION E — USER TEST CHECKLIST
+All items below NOT TESTED for Revision E. Use normal CMD. Preserve logs and profiles.
+
+1. ParrotPatch_RC5_Setup.exe audit — verify Phase 16 and V2.4.4 labels and core preflight.
+2. ParrotPatch_RC5_Setup.exe install — no archive argument; retain PageHeap.
+3. ParrotPatch_RC5_Setup.exe suite — expect 7/7 if files exist and are valid x86 PE.
+4. Run each command independently, observe function and exit.
+   launch parrot: Prody Parrot — animation, synthesis, recognition, training and custom command
+   launch textassist: TextAssist — open and process a harmless local text sample
+   launch voiceassist: VoiceAssist — verify original microphone input and recognition
+   launch sbaitso: Dr. Sbaitso — open and interact with Dr. Sbaitso
+   launch playground: Playground — open and use an available activity
+   launch treasure: Treasure Chest — open and inspect the UI, check whether Parrot must be running
+   launch mailchecker: MailChecker — open and check UI without entering credentials or sending mail
+5. Check new shortcuts and original profile persistence; restart three times.
+6. Test extended stability separately, record errors and duration.
+No functional success claimed until observed.

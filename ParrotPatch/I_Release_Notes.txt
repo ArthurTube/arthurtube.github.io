@@ -1,0 +1,30 @@
+PARROTPATCH 1.0 RC5 — REVISION I / CLASSIC COMPATIBILITY EXPERIMENT
+Created by Arthur Tube (c) 2026 | December 15, 2026
+
+BASELINE: Original Revision H source and website ZIP recovered from ChatGPT Library; both SHA-256 values match the Revision H manifest. Existing setup, seven suite paths, Playground argument, Phase 14 preflight, Phase 16 import and V2.4.4 recognition retained. No proprietary binaries included.
+
+NEW FUNCTIONAL CHANGES
+1. launch-classic: launches the known original Parrot.exe with the original working directory and speech PATH; adds the historical DisableThemes compatibility request to the child environment only. It retains existing inherited compatibility flags. Windows 11 may ignore this request. It does not disable DWM, restore XP graphics architecture, inject code or change system/registry themes. The original XP SP3 compatibility flag is not removed or added by this feature.
+2. launch-modern: same direct launch, no additional visual-style flag. Existing OS compatibility settings and inherited flags are retained; this is a baseline, not a guarantee of modern visual styles.
+3. Both visual launch commands check the known original executable hash, run Phase 14 preflight and refuse when Parrot.exe or legacy Run-Parrot.exe is observed running. Neither command terminates processes. The normal launch parrot command remains unchanged.
+4. profile-backup: checks for closed Mindmaker apps and legacy launcher, copies top-level .aut files from the original Parrot directory and corresponding VirtualStore directory into separate subfolders under a new local backup directory. Source and destination hashes must match before and after the copy. No overwrites, original profile edits, automatic restore or profile upload. The manifest is written only after all discovered copies succeed. A failed command can leave partial backup files; do not treat these as a validated complete backup. This is not a backup of every possible training-related file or proof of profile integrity. Keep all profile copies private.
+
+TEST FROM NORMAL CMD
+1. Close all Mindmaker apps normally. Exit old Run-Parrot if possible. If it auto-starts, temporarily disable its startup entry through Task Manager or move only its existing shortcut to a private backup folder; restore it if needed. Restart if necessary. No automatic migration or termination implemented.
+2. ParrotPatch_RC5_Setup.exe version
+3. ParrotPatch_RC5_Setup.exe install
+4. ParrotPatch_RC5_Setup.exe profile-backup
+5. ParrotPatch_RC5_Setup.exe launch-classic
+   Record appearance, Engine Manager and Arthur.aut messages, microphone/Hot Spot behavior, animation responsiveness and normal shutdown. Stop if errors arise. Never delete or overwrite a profile to make it open.
+6. After closing normally, run ParrotPatch_RC5_Setup.exe launch-modern under identical conditions. If XP SP3 compatibility is enabled in Properties, record it; both tests retain it. To isolate the XP flag, use a separate, explicitly chosen reversible Properties test and restore the original setting afterward. No permanent system-wide theme change required.
+7. Existing microphone-capture (explicit CAPTURE consent only), runtime-watch, runtime-snapshot and diagnostics remain available.
+
+ENGINE MANAGER / PROFILE / AUDIO
+Historical Phase 21 and 22 packages were recovered and read. Phase 22 compared two earlier 36,352-byte belad.aut copies (94 differing file bytes). These are not the new Arthur.aut profile, and neither copy was established as a known-good application reference. No schema, current profile bytes, current Windows crash dump or Engine Manager initialization trace is available. Current profile-load and Engine Manager failure could be related, but cause and order require evidence. No DLL registration, replacement, ACL or profile repair is justified yet.
+Use Microsoft's Process Monitor (https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) to observe the local Parrot.exe and its Mindmaker child processes during startup, including Arthur.aut opens and component registration lookup failures. A failed lookup alone is not proof of a failure if a later lookup succeeds. Record event timestamp, operation, result and relevant paths. Keep profile data and unrelated events private. No automatic COM re-registration included.
+PageHeap stays unchanged. For any later comparison use the documented reversible procedure from Revision H; do not remove protections or alter unrelated diagnostic settings.
+
+LIMITATIONS
+18 offline unit tests passed; one private Phase 16 test skipped (archive not supplied to this build). Linux Go 1.23.2 tests and vet (including Windows target) succeeded; x64 Windows executable cross-compiled. No Windows execution of Revision I or visual flag verification. No confirmed Engine Manager, Arthur.aut, microphone, Hot Spot, speech or animation fix. H actual capture results have not been supplied. Fresh installation and extended stability unverified. Unsigned release. No virtualization, replacement engines, system DLL edits, automatic fatal error suppression or RC6. Website ZIP prepared, not deployed.
+
+References: Microsoft DWM always on: https://learn.microsoft.com/en-us/windows/compatibility/desktop-window-manager-is-always-on ; legacy compatibility flag documentation (archived Microsoft KB 286705): https://mskb.pkisolutions.com/kb/286705 . Historical flag behavior is not established for Windows 11.

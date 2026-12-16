@@ -1,24 +1,72 @@
-go version go1.23.2 linux/amd64
+=== RUN   TestASRDependencyInventoryPreservesExisting
+PRESERVE binimp.dll EMPTY historical-match=false
+ABSENT from canonical ASR BIN: Casrapi.dll
+ABSENT from canonical ASR BIN: Cw3215.dll
+ABSENT from canonical ASR BIN: Encio.dll
+ABSENT from canonical ASR BIN: Grammar.dll
+ABSENT from canonical ASR BIN: Nameseao.dll
+ABSENT from canonical ASR BIN: sh22w32.dll
+ABSENT from canonical ASR BIN: Tos.dll
+--- PASS: TestASRDependencyInventoryPreservesExisting (0.00s)
+=== RUN   TestPrivateASRArchive
+    asr_dependencies_test.go:27: private ASR archive not supplied
+--- SKIP: TestPrivateASRArchive (0.00s)
+=== RUN   TestVisualEnvironment
+--- PASS: TestVisualEnvironment (0.00s)
+=== RUN   TestConflictingLauncher
+--- PASS: TestConflictingLauncher (0.00s)
+=== RUN   TestProfileCopy
+--- PASS: TestProfileCopy (0.01s)
+=== RUN   TestLauncherBackupName
+--- PASS: TestLauncherBackupName (0.00s)
+=== RUN   TestRestoreLauncher
+Previous launcher restored; current launcher backup: /tmp/TestRestoreLauncher2771404305/001/RC5-before-rollback-3349054086.cmd
+--- PASS: TestRestoreLauncher (0.00s)
+=== RUN   TestOrdinaryInstallDoesNotInvokeDebugger
+--- PASS: TestOrdinaryInstallDoesNotInvokeDebugger (0.00s)
+=== RUN   TestGraphicsLibraries
+--- PASS: TestGraphicsLibraries (0.00s)
+=== RUN   TestLauncherState
+--- PASS: TestLauncherState (0.00s)
+=== RUN   TestElevationErrorClassification
+--- PASS: TestElevationErrorClassification (0.00s)
+=== RUN   TestUACActionAllowlist
+--- PASS: TestUACActionAllowlist (0.00s)
+=== RUN   TestCMDLaunchGuardBeforeStart
+--- PASS: TestCMDLaunchGuardBeforeStart (0.00s)
 === RUN   TestDigestAndLabel
 --- PASS: TestDigestAndLabel (0.00s)
 === RUN   TestRejectWrongSource
 --- PASS: TestRejectWrongSource (0.00s)
 === RUN   TestArchiveMemberChecks
---- PASS: TestArchiveMemberChecks (0.01s)
+--- PASS: TestArchiveMemberChecks (0.00s)
 === RUN   TestArchiveRejectsUnverifiedPayload
 --- PASS: TestArchiveRejectsUnverifiedPayload (0.00s)
 === RUN   TestPrivatePhase16Archive
-Authorized local Phase 16 archive: both recorded DLL hashes verified. No archive scripts executed.
---- PASS: TestPrivatePhase16Archive (0.01s)
+    phase16_archive_test.go:97: private authorized archive not supplied
+--- SKIP: TestPrivatePhase16Archive (0.00s)
 === RUN   TestPreflightMissingEmptyInvalidAndComplete
 --- PASS: TestPreflightMissingEmptyInvalidAndComplete (0.00s)
 === RUN   TestRestoreMissingPreservesExistingAndRejectsInvalid
 --- PASS: TestRestoreMissingPreservesExistingAndRejectsInvalid (0.00s)
-=== RUN   TestSuiteInventoryCandidatesAndDuplicates
---- PASS: TestSuiteInventoryCandidatesAndDuplicates (0.00s)
-=== RUN   TestSuiteDoesNotFollowSymlink
---- PASS: TestSuiteDoesNotFollowSymlink (0.00s)
+=== RUN   TestCompareProfileBytes
+--- PASS: TestCompareProfileBytes (0.00s)
+=== RUN   TestCaptureConsent
+--- PASS: TestCaptureConsent (0.00s)
+=== RUN   TestSuiteAllSevenExactPaths
+--- PASS: TestSuiteAllSevenExactPaths (0.00s)
+=== RUN   TestSuiteIgnoresWrongNamesAndBackups
+--- PASS: TestSuiteIgnoresWrongNamesAndBackups (0.00s)
+=== RUN   TestSuiteRejectsInvalidAndLinks
+--- PASS: TestSuiteRejectsInvalidAndLinks (0.00s)
+=== RUN   TestSuiteCaseInsensitiveAndAmbiguity
+--- PASS: TestSuiteCaseInsensitiveAndAmbiguity (0.00s)
+=== RUN   TestSuiteInventoryUsesWindowsNTRoot
+--- PASS: TestSuiteInventoryUsesWindowsNTRoot (0.00s)
+=== RUN   TestOriginalPlaygroundArguments
+--- PASS: TestOriginalPlaygroundArguments (0.00s)
 PASS
-ok  	parrotpatch	0.036s
-go vet: PASS
-/mnt/data/rc5_suite/release/ParrotPatch_RC5_Setup.exe: PE32+ executable for MS Windows 6.01 (console), x86-64, 8 sections
+ok  	parrotpatch	0.023s
+
+go vet ./...: exit 0
+GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath: exit 0

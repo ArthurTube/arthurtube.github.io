@@ -1,0 +1,25 @@
+PARROTPATCH 1.0 RC5 — CLASSIC THEME ADD-ON
+Created by Arthur Tube © 2026 | December 15, 2026
+
+Optional theme reference for Windows 11. Based on the original Windows XP
+Classic configuration, with legacy binary metrics and XP registry exports omitted.
+The author reported successful theme application and Prody Parrot startup on
+Windows 11 build 28000.3784. Animations were nearly frozen and a user-profile
+error remained. This does not establish native XP rendering or full compatibility.
+
+APPLY (no reinstall or administrator privileges normally required)
+Download XP_Classic_Reference.theme to your Downloads folder. Optionally save
+ your current theme via Settings > Personalization > Themes first.
+In CMD:
+  start "" "%USERPROFILE%\Downloads\XP_Classic_Reference.theme"
+Alternatively double-click the downloaded theme and follow Windows prompts.
+
+RESTORE DEFAULT WINDOWS 11 THEME
+In CMD:
+  start "" "%WINDIR%\Resources\Themes\aero.theme"
+To restore your exact previous customized appearance, select your previously
+saved theme in Personalization instead.
+
+This optional add-on does not install system DLLs, import XP registry files,
+modify profiles, change UAC, or disable DWM. It is not a speech-engine repair.
+The RC5 installer remains the existing consolidated candidate, unchanged.

@@ -1,3 +1,8 @@
+REVISION J UPDATE: Revision I four artifact hashes verified. Historical Phase 21 and Phase 22 ZIP CRC checks passed; README files reviewed. Neither package provides a verified profile fix or current Arthur.aut reference. No proprietary DLL or profile included in J.
+
+--- Historical records ---
+Revision I: Phase 21 and Phase 22 Profile Compatibility ZIPs recovered; SHA-256 matches historical inventory. README and Phase 22 Comparison.json reviewed; historical comparisons do not validate current Arthur.aut.
+
 PARROTPATCH RC5 — RECOVERED PHASES
 Created by Arthur Tube © 2026
 10/22 phases located; 12 not located, not proven deleted.
@@ -40,3 +45,5 @@ Revision B: surviving individual Phase 10 inspection script, Phase 11 ASR hash i
 Revision C: both 89,600-byte Phase 16 members in the recovered private archive were hash verified. User audit confirms the V2.4.4 repair hash is present on their computer; no public V2.4.4 repair payload is included. Keep the privately held archive separate from the public setup.
 
 Suite evidence for Revision D: recovered V3.1 VirtualBox/VMware archive Source/xp.c lists original application process names; historical V2.4.4 menu recorded launch options for TextAssist, VoiceAssist, Dr. Sbaitso and Playground. These are references only, no VM code included. No new historical repair payload was recovered in this revision.
+
+Revision K: see K_Historical_Recovery.txt for fresh local archive checks and Library search limitations.

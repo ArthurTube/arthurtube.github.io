@@ -1,16 +1,17 @@
-PARROTPATCH RC5 — COMPATIBILITY REPORT
-Target: Windows 11 x64, original Prody Parrot 2.0 Value Edition x86 (known recorded executable hash, standard paths only).
-PASS (offline): ZIP CRC checks for retrieved archives; Go hash/label checks; refusal of incorrect source; preservation of target in negative test; Go cross-compilation to PE32+ x64. See Offline_Tests.txt.
-REPORTED ON EXISTING RC4 INSTALLATION: native startup, original character, speech synthesis, recognition, spoken commands, training and custom command execution. Existing earlier repairs and Full PageHeap confound the results. Intermittent crashes were previously reported.
-NOT TESTED ON WINDOWS (RC5): installer, local animation repair/rollback, dependencies, shortcut creation/removal, uninstall, fresh installation, profile persistence, actual runtime, two-hour stability.
-NOT RECOVERED: V2.4.3/2.4.4 replacement payloads; phases 1–12. Recorded V2.4.3/2.4.4 speech hashes are inventory labels only, not verified live loader state.
-NOT FIXED: remaining speech lifetime faults, possible profile warning, clean-install dependency restoration. Original error handling preserved. No claim of universal compatibility.
-Known limitations: standard paths and one recorded Parrot.exe hash supported; other editions/builds rejected by EXE. Standalone CMD is the legacy helper, not audited setup. No automatic proprietary dependency retrieval. No automatic clean-install repair without an authorized local animation DLL. Optional shortcut creation depends on Windows PowerShell and WScript.Shell; no policy bypass. Unsigned executable. No runtime Windows environment available.
+ParrotPatch 1.0 RC5 — Launcher Guard candidate, 2026-12-15
+Created by Arthur Tube © 2026
 
-Revision B offline results: four unit tests and go vet passed, including synthetic x86 file fixtures, empty/missing/invalid file rejection, successful absent-file copy, exact hash verification and preservation of existing/empty files. Windows x64 executable rebuilt. Phase 14 core-file preflight is now integrated. Optional original dependency recovery supports six known original ASR files from a user-authorized local backup. No automatic repair of existing corrupt files or missing modified speech DLLs. This is not evidence that Engine Manager or the fatal error is fixed. No Windows tests performed.
+Actual change: normal CMD run now checks for existing Parrot or Run-Parrot processes before launch, refuses on a detected conflict or PowerShell check error, and does not terminate processes. It retains the original environment and working directory setup. Existing visual launches already have a similar check. This is a best-effort snapshot, not an atomic single-instance lock; simultaneous launches may still race. It is not evidence of the underlying TTS failure being resolved.
+New suite shortcut names and companion executable filename prevent collision with an earlier consolidated companion executable; older shortcuts remain available and should not be run concurrently.
 
-Revision C: User-provided December 14 RC5 audit passed static core preflight and installer exit code 0. It detected ORIGINAL_PHASE16_BASELINE after reinstall and V244_REPORTED_REPAIR_HASH. Both recovered Phase 16 ZIP member hashes independently matched; direct local import staging tested offline. Windows install/rollback and all runtime functions still not tested for revision C. No modifications to speech components or profiles by the animation import.
+No original DLL or profile modified, no theme changed, no fatal-error handler bypassed. Phase 16 and V2.4.4 handling unchanged. Original DLLs not redistributed. The original Phase 19 README explicitly records the speech lifetime cause as unknown; the user-provided installed hashes match the archive references. No proprietary C++ source required.
 
-REVISION D UPDATE (supersedes earlier status where inconsistent):
-Revision C user log 2026-12-14 22:08 local: repair-animation exit 0, PHASE16_REPAIR_PRESENT, V244_REPORTED_REPAIR_HASH, core preflight true; subsequent user reported "It works." This supports local repair install and reported native Parrot operation, not a clean install or long-term stability.
-Revision D suite discovery and launch options compiled. TextAssist, VoiceAssist, Dr. Sbaitso, Playground and MailChecker: runtime NOT TESTED. Treasure Chest: original UI, no independent entry point established. Earlier V2.4.4 menu listed four companion launch options; recovered V3.1 Source/xp.c references DrSbaitso.exe, TextAssist.exe, VoiceAssist.exe, Playground.exe and bonusplayground.exe. MailChecker.exe is a conservative candidate name, not a verified path. No VMware components imported. Nine Linux offline tests passed, including private archive validation and synthetic PE candidate fixtures. Windows runtime and shortcuts NOT TESTED. No authorized public redistribution established, so automatic download is disabled. No claim of complete suite compatibility.
+Offline validation: Go tests and go vet passed, Windows x64 cross-compilation succeeded. See Offline_Tests.txt for test count and skips. No Windows runtime, PowerShell execution, or speech tests performed here. The guard is a preventative launcher correction, not a confirmed engine repair. Unrecoverable-error, speech, recognition and animation remain unverified/unresolved.
+
+Install from normal CMD after closing Parrot and legacy launcher normally:
+  ParrotPatch_RC5_Setup.exe version
+  ParrotPatch_RC5_Setup.exe install
+  "%LOCALAPPDATA%\ParrotPatch\ParrotPatch.cmd" run
+The installer preserves a previous different launcher and prints its backup filename. To roll back, close Parrot normally and run:
+  ParrotPatch_RC5_Setup.exe rollback-launcher RC5-previous-launcher-<actual digits>.cmd
+Use actual filename printed at install; do not type placeholder. Prior companion shortcuts remain available. Keep original backup and existing theme.

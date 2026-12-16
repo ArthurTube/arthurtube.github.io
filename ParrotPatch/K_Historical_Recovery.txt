@@ -1,0 +1,24 @@
+Revision K historical recovery audit — 15 December 2026
+All listed archives CRC verified locally; hashes are identity checks, not evidence of successful repair.
+No historical binaries or private profile content redistributed.
+
+ASR_BIN.zip | members 30 | SHA256 4bfacc9a3745e9e38699c473bba33a084c08d0e735e3da6afbdf89202c81fda1 | CRC PASS
+ProdyParrot_2.0_Value_Edition_Native_Windows11_RC.zip | members 121 | SHA256 c5834926869c8cb9a2373638ee444016e13c9943b5e05e96e9e4bdac58c06232 | CRC PASS
+ProdyParrot_Phase13_Native_Recovery.zip | members 8 | SHA256 c14617dd0342f837fa9abb169c387e0bea405ca478b0320d9a7f417379c70fdf | CRC PASS
+ProdyParrot_Phase16_AnimChar_Repair.zip | members 14 | SHA256 8657f73650b36baafc87bf7eadec2d953bc429637feadd449ae6f17122facdc5 | CRC PASS
+ProdyParrot_Phase17_Runtime_Monitor.zip | members 6 | SHA256 676741de63027c889c33e5ababef02f7b70eb99f14f8666451c2ac0b6a52f97f | CRC PASS
+ProdyParrot_Phase22_CMD_Setup.zip | members 8 | SHA256 8f6e9bbb860b4c8ca27b8d1cb4181695ff6f09e568270993553cc490ce9726a5 | CRC PASS
+ProdyParrot_Phase15_Native_Debugging.zip | members 14 | SHA256 df08e30092e2d9b23777cd934327066b3ab420eb8ffe66581862570c71af8cc9 | CRC PASS
+ProdyParrot_Phase18_Animation_Engine_Repair.zip | members 16 | SHA256 4b62e5d751594d2b5438a4b09d65808a7b1b1d065178f2839ec68cffb86e4dc1 | CRC PASS
+ProdyParrot_Phase19_Speech_Lifetime_Investigation.zip | members 20 | SHA256 d1410ddc9b44bd6cfb61e8dddcff67331072ac1a895b61077d8975a394675c1a | CRC PASS
+ProdyParrot_Phase20_Debugger_Diagnostics.zip | members 7 | SHA256 45e53053e632b88e7437f0545e9c3d4112fdf19b603ea8e500662e0d789bedd6 | CRC PASS
+ProdyParrot_Phase21_Profile_Investigation.zip | members 7 | SHA256 a5a8119f81b76f0c0ff0c2e3e771bf4ef5830ab4645a94c8e6ebba39d5ac306f | CRC PASS
+ProdyParrot_Phase22_Profile_Compatibility.zip | members 7 | SHA256 7cb385fae82622d9dcadaae40378a8b977b20545c6cc561bcac58d4c33b9f6b2 | CRC PASS
+
+Phases 13–22: 10 of requested 13 phase numbers present. Phase 14 identified by README of Native Windows11 RC archive.
+Phases 10–12: no full archives located; Phase 12 source inventory recovered; Phase 10/11 evidence noted in prior inventory, not newly recovered as standalone files.
+V1.0 RC1–RC5 source/setup and website artifacts identified in Library; older ProdyParrot V1.x–V2.x complete releases not located in listed older ZIP/EXE entries.
+V2.4.3, V2.4.4 and V2.4.5: recovered historical text describes prior repair and test results, not original complete patch bundles. V2.4.4 installed hash observed in recent Windows logs. V2.4.5 request is not proof of a delivered patch.
+V3.1: complete VM integration archives identified in Library; historical source map in Phase 14 confirms archived integration source, not native original Mindmaker code. Excluded from runtime and public package.
+ASR_BIN.zip: Rec1532.exe and windspli.dll are zero-byte entries; do not restore. No new native repair payload located.
+Historical V2.4.4 notes describe XP vs Windows 11 differences: AudioMixer.dll/Parrot.dll not observed on failing capture, versus ParrotSP.dll observed. This is historical user-provided evidence, not independently verified raw trace. V2.4.5 notes report inconclusive Engine Manager trace.
